@@ -1,8 +1,8 @@
 # Hi, I'm Atharva Dubal 👋
 
-**MCA Student | Data & Business Analytics | Operations & Project Management**
+**MCA Student | Business Management | Logistics & Operations | Data Analytics**
 
-Passionate about transforming data into meaningful business insights, improving operational performance, and supporting informed decision-making through analytics, business intelligence, and structured management practices.
+Passionate about business operations, logistics, supply chain management, organizational efficiency and data-driven decision-making. Interested in combining management practices, analytical thinking and technology to solve business challenges and improve operational performance.
 
 📍 Mumbai, India
 
@@ -10,46 +10,81 @@ Passionate about transforming data into meaningful business insights, improving 
 
 ## About Me
 
-- Final-semester Master of Computer Applications (MCA) student.
-- Interested in Data Analytics, Business Analytics, Business Intelligence, Operations and Project Management.
-- Experienced in developing academic and portfolio-based analytical solutions using Excel, SQL, Python and Power BI.
-- Interested in business performance monitoring, KPI analysis, resource planning, risk assessment and process improvement.
-- Open to internship and entry-level opportunities in analytics, operations and management-oriented roles.
+- Final-semester Master of Computer Applications (MCA) student with a strong interest in business and management-oriented roles.
+- Interested in logistics, supply chain management, operations, administration, project coordination and business analytics.
+- Possess analytical, organizational, problem-solving and technical competencies developed through academic projects and research.
+- Interested in operational efficiency, resource planning, business process improvement and performance management.
+- Open to internship and entry-level opportunities across business operations, logistics, management, administration and analytics.
+
+---
+
+## Areas of Interest
+
+- Logistics & Supply Chain Management
+- Business & Operations Management
+- Administration & Business Support
+- Project Management & Coordination
+- Procurement & Vendor Management
+- Business Process Improvement
+- Data & Business Analytics
+- Business Intelligence & Decision Support
 
 ---
 
 ## Skills & Competencies
 
-### Data Analytics & Business Intelligence
+### Management & Business Operations
 
-- Data Cleaning & Transformation
-- Exploratory Data Analysis
-- Data Visualization & Dashboard Development
-- KPI Development & Performance Monitoring
-- Data Validation & Business Reporting
-- Analytical Interpretation & Decision Support
-
-### Business & Operations Management
-
-- Business Requirements Analysis
 - Project Planning & Monitoring
-- Budget & Cost Variance Analysis
-- Resource Allocation & Effort Analysis
+- Resource Planning & Allocation
+- Budget & Cost Analysis
 - Risk Assessment & Mitigation Planning
-- Milestone Tracking & Schedule Analysis
-- Business Documentation & Process Improvement
+- Business Requirements Analysis
+- Performance Monitoring & Reporting
+- Business Documentation
+- Process Analysis & Improvement
 
-### Tools & Technologies
+### Logistics & Supply Chain — Areas of Knowledge
+
+- Supply Chain Analytics
+- Supplier Performance Evaluation
+- Logistics & Transportation Management Concepts
+- Cold Chain Management
+- Cost & Operational Efficiency Analysis
+- Supply Chain Risk & Traceability
+
+### Analytical & Technical Skills
+
+- Data Analysis & Interpretation
+- Data Cleaning & Transformation
+- KPI Development & Monitoring
+- Dashboard Development
+- Business Intelligence & Reporting
+- Database Management
+- Exploratory Data Analysis
+
+### Professional Skills
+
+- Analytical Thinking
+- Problem-Solving
+- Team Collaboration
+- Organization & Planning
+- Attention to Detail
+- Communication & Presentation
+- Adaptability
+
+---
+
+## Tools & Technologies
 
 ![Excel](https://img.shields.io/badge/Microsoft_Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 ![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Google Colab](https://img.shields.io/badge/Google_Colab-F9AB00?style=for-the-badge&logo=googlecolab&logoColor=black)
+![Microsoft Office](https://img.shields.io/badge/Microsoft_Office-D83B01?style=for-the-badge)
 
-**Additional competencies:** Power Query, DAX, Pivot Tables, Matplotlib, Microsoft Office and Relational Database Management.
+**Additional Tools:** Power Query, DAX, Pivot Tables, Matplotlib and Google Colab.
 
 ---
 
@@ -57,68 +92,77 @@ Passionate about transforming data into meaningful business insights, improving 
 
 ### 1. ProjectPulse — Project Portfolio, Resource & Budget Analytics
 
-An end-to-end business and operations analytics case study designed to support management-level decision-making across a simulated IT project portfolio.
+A comprehensive business operations and project management case study focused on monitoring organizational performance, financial expenditure, resource allocation, project schedules and operational risks.
 
-- Analyzed 421 synthetic records across 15 projects and six relational tables.
-- Evaluated a ₹22.90 million portfolio budget and 11,290 recorded effort hours.
-- Identified budget overruns, resource workload patterns, milestone delays and project risks.
-- Developed three interactive Power BI dashboards for executive and operational reporting.
+- Evaluated a simulated portfolio of 15 IT projects with a total budget of ₹22.90 million.
+- Analyzed 11,290 recorded effort hours to identify resource workload patterns and effort overruns.
+- Assessed project performance, budget variances, milestone delays and operational risks.
+- Developed management-level dashboards for performance monitoring and decision support.
 - Prepared a Business Requirements Document, Business Insights Report and Project Management & Governance Plan.
-- Formulated actionable management recommendations based on analytical findings.
+- Proposed management recommendations for improving project performance, cost control and resource planning.
 
-**Tools:** Excel, MySQL, Python, Pandas, Power BI
+**Key Domains:** Operations Management, Project Management, Financial Analysis, Resource Planning, Risk Management and Business Intelligence.
+
+**Tools:** Excel, MySQL, Python and Power BI.
 
 [Explore ProjectPulse Portfolio](https://github.com/Atharva21dubal/ProjectPulse-Portfolio)
 
-### 2. Supplier Data Analysis — Power BI
+### 2. Pharmaceutical Cold Chain — Predictive Quality Assessment
 
-A business intelligence project focused on evaluating supplier performance, delivery efficiency and cost trends through interactive visualizations.
+A research project focused on pharmaceutical logistics, cold chain supply chains, predictive quality assessment and supply chain traceability.
 
-- Analyzed supplier-related performance indicators.
-- Transformed and structured data for analytical reporting.
-- Developed interactive dashboards to support supplier performance evaluation.
-- Presented business insights through visual reports.
+- Studied environmental and operational factors affecting pharmaceutical cold chain quality.
+- Analyzed temperature exposure, storage conditions and operational risk indicators.
+- Developed predictive models to identify potential cold chain risks.
+- Applied explainable AI to support the interpretation of risk predictions.
+- Explored blockchain-enabled traceability for transparent supply chain monitoring.
 
-**Tools:** Power BI, Power Query, DAX
-
-### 3. Pharmaceutical Cold Chain — Predictive Quality Assessment
-
-A research-oriented project exploring Explainable AI and Blockchain for predictive drug quality assessment in pharmaceutical cold chain supply chains.
-
-- Analyzed environmental and operational supply chain data.
-- Developed machine learning models for predictive cold chain risk assessment.
-- Applied explainable AI techniques to interpret model predictions.
-- Explored blockchain-enabled traceability and decision-support mechanisms.
-
-**Tools & Concepts:** Python, Machine Learning, SHAP, Google Colab, Supply Chain Analytics
+**Key Domains:** Pharmaceutical Logistics, Supply Chain Management, Quality Management, Risk Assessment and Predictive Analytics.
 
 **Status:** Research paper drafted; not yet published.
+
+### 3. Supplier Performance Analysis — Power BI
+
+A business intelligence project focused on supplier performance, delivery efficiency and cost analysis.
+
+- Evaluated supplier-related performance indicators.
+- Analyzed delivery efficiency and expenditure trends.
+- Developed interactive dashboards for supplier performance monitoring.
+- Presented analytical insights to support business and procurement decisions.
+
+**Key Domains:** Supplier Management, Procurement Analytics, Operational Performance and Business Intelligence.
+
+**Tools:** Power BI, Power Query and DAX.
 
 ---
 
 ## Achievements & Certifications
 
 - **NPTEL — Learning Analytics Tools:** Elite + Gold Certification, Top 5%.
-- Research paper presentation at an academic conference.
-- Completed an end-to-end analytics portfolio integrating data analysis, business intelligence, business requirements and project governance.
+- Presented a research paper at an academic conference.
+- Completed an end-to-end business operations and project portfolio analytics case study.
+- Developed business requirements, project governance and management reporting documentation.
 
 ---
 
-## Areas of Interest
+## Career Interests
 
+Open to internship and entry-level opportunities in:
+
+- Logistics & Supply Chain
+- Business & Operations Management
+- Administration & Business Support
+- Management Trainee Roles
+- Procurement & Vendor Management
+- Project Coordination & PMO
 - Data & Business Analytics
 - Business Intelligence
-- Operations Management
-- Project Management & PMO
-- Supply Chain Analytics
-- Business Process Improvement
-- Performance Reporting & Decision Support
 
 ---
 
 ## Connect With Me
 
-Open to professional opportunities, analytical projects and collaborative learning in data, business and operations management.
+Interested in professional opportunities, continuous learning and collaborative initiatives across business, management, logistics, operations and technology.
 
 Email - atharvadubal21@gmail.com
 
@@ -126,4 +170,4 @@ Email - atharvadubal21@gmail.com
 
 ---
 
-*Transforming data into insights, insights into decisions, and decisions into business value.*
+*Combining business understanding, analytical thinking and technology to drive operational excellence.*
